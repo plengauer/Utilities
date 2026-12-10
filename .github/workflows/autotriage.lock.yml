@@ -547,6 +547,7 @@ jobs:
     permissions:
       contents: read
       issues: read # Read issues and comments for workflow context.
+      actions: read
     cache-mode: read
     timeout-minutes: 60
     env:
